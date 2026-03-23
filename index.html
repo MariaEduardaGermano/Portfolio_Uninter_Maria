@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Maria</title>
+
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+    <button id="toggle-theme" title="Alternar Tema">🌓</button>
+
+    <div class="capa" id="inicio">
+        <div class="conteudo-capa">
+            <h1>MARIA<br>GERMANO</h1>
+            <div class="linha-decorativa"></div>
+            <p class="subtitulo-portfolio">p o r t f ó l i o</p>
+        </div>
+    </div>
+
+    <header id="menu-principal">
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section id="sobre" class="secao-revelar">
+            <h2>Sobre mim</h2>
+            <div class="card">
+                <p>
+                    Olá! Meu nome é Maria Eduarda e sou estudante na UNINTER. 
+                    Sou iniciante na área de Análise e Desenvolvimento de Sistemas. 
+                    Meu objetivo é desenvolver projetos que contribuam para a resolução 
+                    de problemas reais do dia a dia.
+                </p>
+            </div>
+        </section>
+
+        <section id="formacao" class="secao-revelar">
+            <h2>Formação</h2>
+            <div class="card">
+                <ul>
+                    <li><strong>CST em ADS</strong> - UNINTER (Em andamento)</li>
+                    <li><strong>Técnico em Biotecnologia</strong> - IFPR</li>
+                    <li><strong>Inglês</strong> - Básico / Intermediário</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="portfolio" class="secao-revelar">
+            <h2>Portfólio</h2>
+
+            <div class="grid-portfolio" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+
+                <div class="projeto-card">
+                    <h3>G.COIN - Figma</h3>
+                    <p>Protótipo de aplicativo feito no Figma.</p>
+                    <a href="https://www.figma.com/design/jIPgY77u013ltWuCylUzQm/G.COIN?node-id=0-1" target="_blank">Ver Projeto</a>
+                </div>
+
+                <div class="projeto-card">
+                    <h3>MyPage</h3>
+                    <p>Minha primeira página pessoal.</p>
+                    <a href="https://mariaeduardagermano.github.io/MyPage/" target="_blank">Ver Projeto Online</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contato" class="secao-revelar">
+            <h2>Contato</h2>
+
+            <div class="card">
+                <form id="formulario-contato" novalidate>
+
+                    <div class="campo">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" required></textarea>
+                    </div>
+
+                    <button type="submit">ENVIAR</button>
+
+                    <p id="mensagem-sucesso" style="display:none; color: lightgreen; margin-top:10px;">
+                        Mensagem enviada com sucesso!
+                    </p>
+
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Maria Eduarda Martins Germano</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
